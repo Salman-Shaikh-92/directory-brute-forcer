@@ -1,30 +1,3 @@
----
-
-## 🛡️ Disclaimer
-
-**For Educational Purposes Only.**
-The use of this tool for attacking targets without prior mutual consent is illegal. It is the end user's responsibility to obey all applicable local, state, and federal laws. Developers assume no liability and are not responsible for any misuse or damage caused by this program.
-
----
-
-## 🤝 Contributing
-
-Contributions, issues, and feature requests are welcome! Feel free to check the [issues page](https://github.com/YOUR_USERNAME/directory-brute-forcer/issues).
-
----
-
-### ⭐ Show your support
-If you find this project useful, give it a **Star** on GitHub!
-
----
-
-### Tips for GitHub:
-1. **Badges:** Maine upar badges (Python version, License) add kiye hain, ye GitHub pe bahut professional lagte hain.
-2. **License:** GitHub pe repository banate waqt **MIT License** select kar lena, wo standard hoti hai.
-3. **Screenshots:** Agar ho sake to terminal ka ek screenshot leProfessional standard ki README wahi hoti hai jo dekhne mein clean ho aur jisme saari information clear di gayi ho. Aapke script ke liye maine niche ek ekdam mast version taiyar kiya hai, isko copy-paste karlo:
-
----
-
 # 🕵️‍♂️ Directory Buster: Simple Brute-Forcer
 
 ![Python Version](https://img.shields.io/badge/python-3.6%2B-blue.svg)
@@ -50,7 +23,7 @@ Follow these steps to get the tool running on your local machine:
 
 1.  **Clone the Repository**
     ```bash
-    git clone [https://github.com/YOUR_USERNAME/directory-brute-forcer.git](https://github.com/YOUR_USERNAME/directory-brute-forcer.git)
+    git clone [https://github.com/Salman-Shaikh-92/directory-brute-forcer.git](https://github.com/Salman-Shaikh-92/directory-brute-forcer.git)
     cd directory-brute-forcer
     ```
 
@@ -62,7 +35,7 @@ Follow these steps to get the tool running on your local machine:
 
 3.  **Install Dependencies**
     ```bash
-    pip install -r requirements.txt
+    pip install requests
     ```
 
 ---
@@ -70,5 +43,6 @@ Follow these steps to get the tool running on your local machine:
 ## 🛠 Usage
 
 To start scanning, simply execute the script:
+
 ```bash
 python main.py
